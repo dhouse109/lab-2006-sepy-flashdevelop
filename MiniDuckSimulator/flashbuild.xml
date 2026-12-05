@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<flashBuild>
+  <classPaths>
+    <classPath>C:\@Projects\109studios\Flash\com</classPath>
+    <classPath>C:\Documents and Settings\dhouse.109STUDIOS\Local Settings\Application Data\Macromedia\Flash 8\en\Configuration\Classes\</classPath>
+    <classPath>C:\Program Files\FlashDevelop\Library\</classPath>
+    <classPath>C:\Program Files\FlashDevelop\AS3_intrinsic_classes</classPath>
+    <classPath>C:\@Projects\109studios\Flash\com</classPath>
+  </classPaths>
+  <build name="Build 1" testMovie="" shortcut="">
+    <flex2>
+      <setting key="Accessible">False</setting>
+      <setting key="AllowSourcePathOverLap">True</setting>
+      <setting key="As3">True</setting>
+      <setting key="Benchmark">True</setting>
+      <setting key="ContextRoot">
+      </setting>
+      <setting key="Contributor">
+      </setting>
+      <setting key="Creator">
+      </setting>
+      <setting key="Date">
+      </setting>
+      <setting key="Debug">False</setting>
+      <setting key="DebugPassword">
+      </setting>
+      <setting key="DefaultBackgroundColor">13421823</setting>
+      <setting key="DefaultFrameRate">24</setting>
+      <setting key="DefaultSize">
+      </setting>
+      <setting key="DefaultCssUrl">
+      </setting>
+      <setting key="Description">
+      </setting>
+      <setting key="DumpConfig">
+      </setting>
+      <setting key="Es">False</setting>
+      <setting key="Externs" />
+      <setting key="ExternalLibraryPath" />
+      <setting key="FileSpecs" />
+      <setting key="FontsLanguagesLanguageRange">
+      </setting>
+      <setting key="FontsManagers" />
+      <setting key="FontsMaxCachedFonts">
+      </setting>
+      <setting key="FontsMaxGlyphsPerFace">
+      </setting>
+      <setting key="FramesFrame" />
+      <setting key="GenerateFrameLoader">False</setting>
+      <setting key="HeadlessServer">True</setting>
+      <setting key="IncludeLibraries" />
+      <setting key="Includes" />
+      <setting key="Incremental">False</setting>
+      <setting key="KeepGeneratedActionScript">False</setting>
+      <setting key="Language">
+      </setting>
+      <setting key="LazyInit">False</setting>
+      <setting key="LibraryPath" />
+      <setting key="LinkReport">
+      </setting>
+      <setting key="LoadConfig">
+      </setting>
+      <setting key="LoadExterns" />
+      <setting key="Locale">
+      </setting>
+      <setting key="LocalizedDescription">
+      </setting>
+      <setting key="LocalizedTitle">
+      </setting>
+      <setting key="NamespacesNamespace">
+      </setting>
+      <setting key="Optimize">False</setting>
+      <setting key="Output">
+      </setting>
+      <setting key="Publisher">
+      </setting>
+      <setting key="ResourceBundleList">
+      </setting>
+      <setting key="RuntimeSharedLibraries" />
+      <setting key="Services">
+      </setting>
+      <setting key="ShowActionScriptWarnings">True</setting>
+      <setting key="ShowBindngWarnings">True</setting>
+      <setting key="ShowDeprecationWarnings">True</setting>
+      <setting key="SourcePath" />
+      <setting key="Strict">True</setting>
+      <setting key="Theme" />
+      <setting key="Title">
+      </setting>
+      <setting key="UseNetwork">True</setting>
+      <setting key="VerboseStackTraces">False</setting>
+      <setting key="Warnings">True</setting>
+      <setting key="Additional">
+      </setting>
+      <setting key="Input">MiniDuckSimulator.as</setting>
+    </flex2>
+  </build>
+</flashBuild>

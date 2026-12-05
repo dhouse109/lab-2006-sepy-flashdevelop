@@ -1,0 +1,70 @@
+﻿<flash_project name="Taking_On_Flash" version="1">
+    <project_folder name="images" expanded="false">
+        <project_folder name="FlashDevelop" expanded="false">
+            <project_folder name="flash" expanded="false">
+                <project_file path="../images/FlashDevelop/flash/IDE11.jpg" filetype="jpg" />
+                <project_file path="../images/FlashDevelop/flash/IDE02.jpg" filetype="jpg" />
+                <project_file path="../images/FlashDevelop/flash/IDE03.jpg" filetype="jpg" />
+                <project_file path="../images/FlashDevelop/flash/IDE04.jpg" filetype="jpg" />
+                <project_file path="../images/FlashDevelop/flash/IDE05.jpg" filetype="jpg" />
+                <project_file path="../images/FlashDevelop/flash/IDE06.jpg" filetype="jpg" />
+                <project_file path="../images/FlashDevelop/flash/IDE07.jpg" filetype="jpg" />
+                <project_file path="../images/FlashDevelop/flash/IDE08.jpg" filetype="jpg" />
+                <project_file path="../images/FlashDevelop/flash/IDE09.jpg" filetype="jpg" />
+                <project_file path="../images/FlashDevelop/flash/IDE10.jpg" filetype="jpg" />
+                <project_file path="../images/FlashDevelop/flash/IDE01.jpg" filetype="jpg" />
+            </project_folder>
+            <project_file path="../images/FlashDevelop/Settings04.jpg" filetype="jpg" />
+            <project_file path="../images/FlashDevelop/IDE01.jpg" filetype="jpg" />
+            <project_file path="../images/FlashDevelop/IDE02.jpg" filetype="jpg" />
+            <project_file path="../images/FlashDevelop/IDE03.jpg" filetype="jpg" />
+            <project_file path="../images/FlashDevelop/IDE04.jpg" filetype="jpg" />
+            <project_file path="../images/FlashDevelop/IDE05.jpg" filetype="jpg" />
+            <project_file path="../images/FlashDevelop/IDE06.jpg" filetype="jpg" />
+            <project_file path="../images/FlashDevelop/IDE07.jpg" filetype="jpg" />
+            <project_file path="../images/FlashDevelop/IDE08.jpg" filetype="jpg" />
+            <project_file path="../images/FlashDevelop/IDE09.jpg" filetype="jpg" />
+            <project_file path="../images/FlashDevelop/IDE10.jpg" filetype="jpg" />
+            <project_file path="../images/FlashDevelop/IDE11.jpg" filetype="jpg" />
+            <project_file path="../images/FlashDevelop/ProjectProperties01.jpg" filetype="jpg" />
+            <project_file path="../images/FlashDevelop/ProjectProperties02.jpg" filetype="jpg" />
+            <project_file path="../images/FlashDevelop/ProjectProperties03.jpg" filetype="jpg" />
+            <project_file path="../images/FlashDevelop/Settings01.jpg" filetype="jpg" />
+            <project_file path="../images/FlashDevelop/Settings03.jpg" filetype="jpg" />
+            <project_file path="../images/FlashDevelop/GlobalClasspaths01.jpg" filetype="jpg" />
+        </project_folder>
+        <project_folder name="SEPY" expanded="false">
+            <project_folder name="flash" expanded="false">
+                <project_file path="../images/Sepy/flash/IDE09.jpg" filetype="jpg" />
+                <project_file path="../images/Sepy/flash/FlashIDE02.jpg" filetype="jpg" />
+                <project_file path="../images/Sepy/flash/IDE01.jpg" filetype="jpg" />
+                <project_file path="../images/Sepy/flash/IDE02.jpg" filetype="jpg" />
+                <project_file path="../images/Sepy/flash/IDE03.jpg" filetype="jpg" />
+                <project_file path="../images/Sepy/flash/IDE04.jpg" filetype="jpg" />
+                <project_file path="../images/Sepy/flash/IDE05.jpg" filetype="jpg" />
+                <project_file path="../images/Sepy/flash/IDE06.jpg" filetype="jpg" />
+                <project_file path="../images/Sepy/flash/IDE07.jpg" filetype="jpg" />
+                <project_file path="../images/Sepy/flash/IDE08.jpg" filetype="jpg" />
+                <project_file path="../images/Sepy/flash/FlashIDE01.jpg" filetype="jpg" />
+            </project_folder>
+            <project_file path="../images/Sepy/Preferences04.jpg" filetype="jpg" />
+            <project_file path="../images/Sepy/FlashIDE01.jpg" filetype="jpg" />
+            <project_file path="../images/Sepy/FlashIDE02.jpg" filetype="jpg" />
+            <project_file path="../images/Sepy/IDE01.jpg" filetype="jpg" />
+            <project_file path="../images/Sepy/IDE02.jpg" filetype="jpg" />
+            <project_file path="../images/Sepy/IDE03.jpg" filetype="jpg" />
+            <project_file path="../images/Sepy/IDE04.jpg" filetype="jpg" />
+            <project_file path="../images/Sepy/IDE05.jpg" filetype="jpg" />
+            <project_file path="../images/Sepy/IDE06.jpg" filetype="jpg" />
+            <project_file path="../images/Sepy/IDE07.jpg" filetype="jpg" />
+            <project_file path="../images/Sepy/IDE08.jpg" filetype="jpg" />
+            <project_file path="../images/Sepy/IDE09.jpg" filetype="jpg" />
+            <project_file path="../images/Sepy/Preferences01.jpg" filetype="jpg" />
+            <project_file path="../images/Sepy/Preferences02.jpg" filetype="jpg" />
+            <project_file path="../images/Sepy/Preferences03.jpg" filetype="jpg" />
+            <project_file path="../images/Sepy/ClassPath01.jpg" filetype="jpg" />
+        </project_folder>
+    </project_folder>
+    <project_file path="./Slide_FlashDevelop.fla" filetype="fla" profile="" def_file="true" />
+    <project_file path="./Slide_SEPY.fla" filetype="fla" profile="" />
+</flash_project>

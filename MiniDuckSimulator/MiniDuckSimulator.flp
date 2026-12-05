@@ -1,0 +1,23 @@
+﻿<flash_project name="MiniDuckSimulator" version="1">
+    <project_folder name="classes" expanded="true">
+        <project_file path="../ADuck.as" filetype="as" />
+        <project_file path="../DecoyDuck.as" filetype="as" />
+        <project_file path="../FakeQuack.as" filetype="as" />
+        <project_file path="../FlyNoWay.as" filetype="as" />
+        <project_file path="../FlyRocketPowered.as" filetype="as" />
+        <project_file path="../FlyWithWings.as" filetype="as" />
+        <project_file path="../IDuck.as" filetype="as" />
+        <project_file path="../IFlyBehavior.as" filetype="as" />
+        <project_file path="../IQuackBehavior.as" filetype="as" />
+        <project_file path="../MallardDuck.as" filetype="as" />
+        <project_file path="../ModelDuck.as" filetype="as" />
+        <project_file path="../MuteQuack.as" filetype="as" />
+        <project_file path="../Quack.as" filetype="as" />
+        <project_file path="../RedHeadDuck.as" filetype="as" />
+        <project_file path="../RubberDuck.as" filetype="as" />
+        <project_file path="../Squeak.as" filetype="as" />
+    </project_folder>
+    <project_file path="MiniDuckSimulator.fla" filetype="fla" profile="" def_file="true" />
+    <project_file path="./MiniDuckSimulator.as" filetype="as" />
+    <project_file path="./MiniDuckSimulator1.as" filetype="as" />
+</flash_project>
